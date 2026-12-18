@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Warsaw345 🌙
 
-<!--
-**Warsaw345/Warsaw345** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer · TypeScript & Node.js
 
-Here are some ideas to get you started:
+**Tech I use:** R, Java, Elixir, Java & Kotlin, Haskell
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Right now
+
+- 📍 Around Porto
+- 🔨 Building a static site generator
+- 📚 Learning Zig and Java
+
+### Spoken languages
+
+- Speaks Malay, Korean & a bit of Swedish
+
+### Interests
+
+- self-hosting
+- APIs
+- web performance
+
+### Quick intro
+
+- 📍 Based in Porto
+- 🔭 Currently building a weekend experiment
+- 🌱 Learning Ukrainian and English
